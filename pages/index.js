@@ -13,7 +13,7 @@ const D = {
 const features = [
   { icon: '⚡', title: 'Akses Super Cepat', desc: 'Server berperforma tinggi memastikan loading dalam hitungan detik.' },
   { icon: '🔒', title: 'Keamanan Berlapis', desc: 'Enkripsi SSL 256-bit dan proteksi DDoS tingkat enterprise.' },
-  { icon: '📱', title: 'Mobile Responsive', desc: 'Tampilan otomatis menyesuaikan di semua perangkat.' },
+  { icon: '📱', title: 'Responsif di Ponsel', desc: 'Tampilan otomatis menyesuaikan di semua perangkat.' },
   { icon: '🔗', title: 'Link Alternatif', desc: 'Banyak link alternatif resmi yang selalu diperbarui.' },
   { icon: '🎯', title: 'Tampilan Modern', desc: 'Desain antarmuka clean dan intuitif untuk kemudahan navigasi.' },
   { icon: '💬', title: 'Layanan 24 Jam', desc: 'Tim customer service siap membantu kapan saja.' },
@@ -151,8 +151,8 @@ export default function Home() {
           </div>
           <div className="tr">
             <span><span className="ck">✓</span> SSL 256-bit</span>
-            <span><span className="ck">✓</span> Uptime 99.9%</span>
-            <span><span className="ck">✓</span> Support 24/7</span>
+            <span><span className="ck">✓</span> Aktif 99.9%</span>
+            <span><span className="ck">✓</span> Dukungan 24/7</span>
           </div>
         </div></section>
         <section className="sec sec-a" id="fitur"><div className="C">
@@ -189,10 +189,10 @@ export default function Home() {
         </div></section>
         <section className="sec"><div className="C">
           <div className="sg">
-            <div className="sc"><span className="v">99.9%</span><span className="l">Uptime</span></div>
-            <div className="sc"><span className="v">24/7</span><span className="l">Support</span></div>
-            <div className="sc"><span className="v">1M+</span><span className="l">Users</span></div>
-            <div className="sc"><span className="v">5★</span><span className="l">Rating</span></div>
+            <div className="sc"><span className="v">99.9%</span><span className="l">Waktu Aktif</span></div>
+            <div className="sc"><span className="v">24/7</span><span className="l">Dukungan</span></div>
+            <div className="sc"><span className="v">1J+</span><span className="l">Pengguna</span></div>
+            <div className="sc"><span className="v">5★</span><span className="l">Peringkat</span></div>
           </div>
         </div></section>
         <section className="sec"><div className="C">
@@ -215,8 +215,8 @@ export default function Home() {
             <h2>Mengenal Lebih Dekat {D.brand}</h2>
           </div>
           <div className="art">
-            <p>MAXISTOTO di situs resmi MAXISTOTO menyajikan pengalaman digital yang hangat dan menyenangkan. Seperti secangkir kopi favorit yang selalu membuat hari lebih baik, mengakses MAXISTOTO memberikan kenyamanan dan kepuasan tersendiri. Antarmuka yang cozy dan proses login yang smooth membuat setiap kunjungan terasa seperti menikmati espresso terbaik di coffee shop favorit.</p>
-            <p>Racikan sempurna dari MAXISTOTO melalui situs resmi MAXISTOTO menghadirkan blend antara keamanan SSL 256-bit dan kecepatan server premium. Aroma layanan 24/7 yang selalu fresh, link alternatif yang selalu freshly brewed, dan uptime 99,9% menjadikan MAXISTOTO the perfect cup untuk kebutuhan akses digital Anda. Barista support kami siap menyajikan bantuan terbaik setiap saat.</p>
+            <p>MAXISTOTO di situs resmi MAXISTOTO menyajikan pengalaman digital yang hangat dan menyenangkan. Seperti secangkir kopi favorit yang selalu membuat hari lebih baik, mengakses MAXISTOTO memberikan kenyamanan dan kepuasan tersendiri. Antarmuka yang nyaman dan proses masuk yang mulus membuat setiap kunjungan terasa seperti menikmati kopi terbaik di kedai kopi favorit.</p>
+            <p>Racikan sempurna dari MAXISTOTO melalui situs resmi MAXISTOTO menghadirkan perpaduan antara keamanan SSL 256-bit dan kecepatan server premium. Aroma layanan 24 jam yang selalu segar, link alternatif yang selalu diperbarui, dan waktu aktif 99,9% menjadikan MAXISTOTO pilihan sempurna untuk kebutuhan akses digital Anda. Tim dukungan kami siap menyajikan bantuan terbaik setiap saat.</p>
           </div>
         </div></section>
         <section className="sec sec-a" id="faq"><div className="C">
